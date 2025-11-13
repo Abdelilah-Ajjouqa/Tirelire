@@ -1,5 +1,5 @@
-import Group from "../models/Group";
-import User from "../models/User";
+import Group from "../models/Group.js";
+import User from "../models/User.js";
 
 export default class GroupServices {
     static async checkGroupExisting(groupId) {
