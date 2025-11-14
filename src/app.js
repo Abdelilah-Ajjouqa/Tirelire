@@ -12,7 +12,8 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const app = express();
-const db = new MongodbConnection();
+const dbUri = process.env.MONGO_URI;
+const db = new MongodbConnection(dbUri && dbUri.trim() ? dbUri : undefined);
 db.connect();
 
 app.use(express.json());
